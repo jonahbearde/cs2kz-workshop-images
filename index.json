@@ -121,13 +121,13 @@
   },
   "kz_apiisnotresponding": {
     "id": "3835890711",
-    "previewUrl": "https://images.steamusercontent.com/ugc/15154682737924148344/4D3AB8BB8C2DE0D5FA074E4B2A29984FE7FF11A8/",
-    "timeUpdated": 1795917362
+    "previewUrl": "https://images.steamusercontent.com/ugc/11152624187652245845/B9CE8A792ADA27A53D3DE355C84D86D3A5CCB1EB/",
+    "timeUpdated": 1796132515
   },
   "kz_ascend_hv": {
     "id": "3835152316",
     "previewUrl": "https://images.steamusercontent.com/ugc/17139851355342280180/8DA59403BC82D8C445535FBF971C4E81ED800865/",
-    "timeUpdated": 1795917325
+    "timeUpdated": 1796133988
   },
   "kz_asteroid_beach": {
     "id": "3771237485",
@@ -146,8 +146,8 @@
   },
   "kz_azure": {
     "id": "3835360980",
-    "previewUrl": "https://images.steamusercontent.com/ugc/11554273895465242089/97EBCD380DDF295DA789DFA7364483982262BC15/",
-    "timeUpdated": 1795916812
+    "previewUrl": "https://images.steamusercontent.com/ugc/14542206556756953538/C5CA730184354118F771C8A32B3D28A9C4982A2B/",
+    "timeUpdated": 1796139473
   },
   "kz_banjo": {
     "id": "3558360812",
@@ -173,6 +173,11 @@
     "id": "3514400945",
     "previewUrl": "https://images.steamusercontent.com/ugc/15967650113794788854/4CD8644A1CA9320C90365F69E5B85FA826561653/",
     "timeUpdated": 1767916819
+  },
+  "kz_bhop_badges2": {
+    "id": "3848785939",
+    "previewUrl": "https://images.steamusercontent.com/ugc/11953380388567717778/AD3B4645F3B3319B8E36095740481E928214CC40/",
+    "timeUpdated": 1796071324
   },
   "kz_bhop_benchmark": {
     "id": "3699338304",
@@ -1316,8 +1321,8 @@
   },
   "kz_maldives": {
     "id": "3759771524",
-    "previewUrl": "https://images.steamusercontent.com/ugc/9612837264084202215/9442C3A054F33813CA9570560B5E7D4737AB0AA2/",
-    "timeUpdated": 1794402308
+    "previewUrl": "https://images.steamusercontent.com/ugc/11671445001430345795/F6552F044DB1D74414D07302E47A2694263A5545/",
+    "timeUpdated": 1796121861
   },
   "kz_mandelbrot": {
     "id": "3480216540",
@@ -1500,9 +1505,9 @@
     "timeUpdated": 1793813013
   },
   "kz_oloramasa": {
-    "id": "3421622610",
-    "previewUrl": "https://images.steamusercontent.com/ugc/10818632663580015910/C6F7087A2D220694975C42618D7A370354037212/",
-    "timeUpdated": 1768849791
+    "id": "3848508802",
+    "previewUrl": "https://images.steamusercontent.com/ugc/13779779818292028363/443E4F1A29C56F146661A070238180A374937AFF/",
+    "timeUpdated": 1796144162
   },
   "kz_onlime": {
     "id": "3333177952",
@@ -1846,8 +1851,8 @@
   },
   "kz_skiz": {
     "id": "3703060683",
-    "previewUrl": "https://images.steamusercontent.com/ugc/13217875888571730544/718D0153B268A057C6A936E235C31AAEAFC93D61/",
-    "timeUpdated": 1795611190
+    "previewUrl": "https://images.steamusercontent.com/ugc/17963201739963044431/65FFD65C5B6B47B70506067CA770096DC4BAE36E/",
+    "timeUpdated": 1796100900
   },
   "kz_skiz_v": {
     "id": "3842817937",
@@ -2241,8 +2246,8 @@
   },
   "kz_unmake": {
     "id": "3843455539",
-    "previewUrl": "https://images.steamusercontent.com/ugc/11650443704579969955/5DBDB0FC767781A9B15336BC60C36CBBDBF7BCF4/",
-    "timeUpdated": 1796030179
+    "previewUrl": "https://images.steamusercontent.com/ugc/17391548270659198224/DCE351A69BCE667BD6903D029D084A2079AA9EBC/",
+    "timeUpdated": 1796100906
   },
   "kz_valley": {
     "id": "3469847057",
@@ -2301,13 +2306,13 @@
   },
   "kz_wafflehouse_hard": {
     "id": "3829144614",
-    "previewUrl": "https://images.steamusercontent.com/ugc/15687858660006942403/5E13E3F9DE9F9BE043D0F8AF22DE73D138E6042B/",
-    "timeUpdated": 1795597538
+    "previewUrl": "https://images.steamusercontent.com/ugc/11953917767297401437/3C7CBA5DC231B4B27783622F39D795EF479E73B6/",
+    "timeUpdated": 1796142653
   },
   "kz_wafflehouse_x": {
     "id": "3829147286",
-    "previewUrl": "https://images.steamusercontent.com/ugc/14558444280283676736/B088F05399F562D6BA75F4327A98C5D579F742E2/",
-    "timeUpdated": 1795596473
+    "previewUrl": "https://images.steamusercontent.com/ugc/14772306544562902442/16CAE02B0A2D0B4181BB48F38881BAE4B8937F24/",
+    "timeUpdated": 1796142492
   },
   "kz_warcrime_business": {
     "id": "3715143084",
