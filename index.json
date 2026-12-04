@@ -176,8 +176,8 @@
   },
   "kz_bhop_badges2": {
     "id": "3848785939",
-    "previewUrl": "https://images.steamusercontent.com/ugc/9697171430551602907/0E0388FE5961C96233F9952BF80A2E036948CDF0/",
-    "timeUpdated": 1796239567
+    "previewUrl": "https://images.steamusercontent.com/ugc/13696292133749383550/FAA09941459100A4201981BB9ABF04D98FEA2785/",
+    "timeUpdated": 1796333788
   },
   "kz_bhop_benchmark": {
     "id": "3699338304",
@@ -246,8 +246,8 @@
   },
   "kz_blackforest": {
     "id": "3812792491",
-    "previewUrl": "https://images.steamusercontent.com/ugc/11757836345645464138/53CF78D14277D683EDE87095C88B9603DFD71113/",
-    "timeUpdated": 1795972495
+    "previewUrl": "https://images.steamusercontent.com/ugc/14429857915012708247/55FF249F61CF1D19CB09EC6179070043F52C815D/",
+    "timeUpdated": 1796306713
   },
   "kz_blackness": {
     "id": "3458637330",
@@ -365,9 +365,9 @@
     "timeUpdated": 1771938276
   },
   "kz_checkmate": {
-    "id": "3070194623",
-    "previewUrl": "https://images.steamusercontent.com/ugc/16245905561475639654/90B0DB328E341E45BB71131C9980A69E4B65F33C/",
-    "timeUpdated": 1758543625
+    "id": "3778553254",
+    "previewUrl": "https://images.steamusercontent.com/ugc/10366345292620369125/12011C25ECB88B4FDD747CDE3D997A6B47A615FB/",
+    "timeUpdated": 1786013298
   },
   "kz_cheese": {
     "id": "3515664229",
@@ -881,8 +881,8 @@
   },
   "kz_hitech": {
     "id": "3841711501",
-    "previewUrl": "https://images.steamusercontent.com/ugc/15253957443690784469/B277C77010DE7A4988C21447CB7E439A7714B493/",
-    "timeUpdated": 1795592894
+    "previewUrl": "https://images.steamusercontent.com/ugc/14012741891309049068/CB102D690C40B6DAC5B81F0C00CF9531FFBB9378/",
+    "timeUpdated": 1796282232
   },
   "kz_hoist": {
     "id": "3455113833",
@@ -1249,6 +1249,11 @@
     "previewUrl": "https://images.steamusercontent.com/ugc/11292114735561462703/E906A52FFE65F2D589AABB4E9E440332AC992138/",
     "timeUpdated": 1791911241
   },
+  "kz_lionharder": {
+    "id": "3850119927",
+    "previewUrl": "https://images.steamusercontent.com/ugc/17244914102179923980/A5F4BAB0205870D13E338E1DD80D2AD55DCF7E8A/",
+    "timeUpdated": 1796333744
+  },
   "kz_lionheart": {
     "id": "3352277813",
     "previewUrl": "https://images.steamusercontent.com/ugc/10041145110100713030/0ADDB7CBFE975613D6AA1B2F2F6D66C06792688F/",
@@ -1505,9 +1510,9 @@
     "timeUpdated": 1793813013
   },
   "kz_oloramasa": {
-    "id": "3421622610",
-    "previewUrl": "https://images.steamusercontent.com/ugc/10818632663580015910/C6F7087A2D220694975C42618D7A370354037212/",
-    "timeUpdated": 1768849791
+    "id": "3848508802",
+    "previewUrl": "https://images.steamusercontent.com/ugc/15694626714802271890/103F070C569166092982F57DD694D3BC3FCBECF7/",
+    "timeUpdated": 1796295973
   },
   "kz_onlime": {
     "id": "3333177952",
@@ -1746,8 +1751,8 @@
   },
   "kz_sakhalin": {
     "id": "3818832735",
-    "previewUrl": "https://images.steamusercontent.com/ugc/15085276499379833602/B29338A90C1649426E83D632F2D62F20305D1388/",
-    "timeUpdated": 1796240387
+    "previewUrl": "https://images.steamusercontent.com/ugc/12946532980887093953/2E734A0E2C8A5AEFB082B720543CA4B311D0F9AF/",
+    "timeUpdated": 1796306670
   },
   "kz_sanctuary": {
     "id": "3350663039",
@@ -1917,7 +1922,7 @@
   "kz_slide_god": {
     "id": "3823806345",
     "previewUrl": "https://images.steamusercontent.com/ugc/15606212249921936070/AD0C6224A3362A013EB935B1149C811B7A88F0E4/",
-    "timeUpdated": 1794743304
+    "timeUpdated": 1796324907
   },
   "kz_slide_isnt_kz": {
     "id": "3428185106",
@@ -2297,22 +2302,22 @@
   "kz_w1_holiday": {
     "id": "3840906487",
     "previewUrl": "https://images.steamusercontent.com/ugc/11172968153584816101/8861C7488AF28382E5BADD9C880CF9116EBE81FA/",
-    "timeUpdated": 1795362387
+    "timeUpdated": 1796314802
   },
   "kz_wafflehouse_easy": {
     "id": "3829142835",
-    "previewUrl": "https://images.steamusercontent.com/ugc/10212299670047208792/C67C516090B633E3955E977DE3C8219060A979DA/",
-    "timeUpdated": 1795599427
+    "previewUrl": "https://images.steamusercontent.com/ugc/10798939486533635369/74F24F5F64BB6D1AFBE3D75AAC426064A80FAA50/",
+    "timeUpdated": 1796311138
   },
   "kz_wafflehouse_hard": {
     "id": "3829144614",
-    "previewUrl": "https://images.steamusercontent.com/ugc/11953917767297401437/3C7CBA5DC231B4B27783622F39D795EF479E73B6/",
-    "timeUpdated": 1796142653
+    "previewUrl": "https://images.steamusercontent.com/ugc/15187929793622863967/DBBD2EB0C9DF7483CFD6E664FF5C71F2E518BA7F/",
+    "timeUpdated": 1796311165
   },
   "kz_wafflehouse_x": {
     "id": "3829147286",
-    "previewUrl": "https://images.steamusercontent.com/ugc/14772306544562902442/16CAE02B0A2D0B4181BB48F38881BAE4B8937F24/",
-    "timeUpdated": 1796142492
+    "previewUrl": "https://images.steamusercontent.com/ugc/14939610201436291600/1B5FA0B0A5CA74539584F04D4F943DFF62A05A59/",
+    "timeUpdated": 1796311253
   },
   "kz_warcrime_business": {
     "id": "3715143084",
