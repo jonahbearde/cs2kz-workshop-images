@@ -149,6 +149,11 @@
     "previewUrl": "https://images.steamusercontent.com/ugc/18117950213227198205/56BD8871934BA486E55AA2310639014B83CEA641/",
     "timeUpdated": 1762780268
   },
+  "kz_avoria": {
+    "id": "3859362161",
+    "previewUrl": "https://images.steamusercontent.com/ugc/16549921213581168709/08412728952138E555C2B295488819D35F2326B4/",
+    "timeUpdated": 1797731864
+  },
   "kz_azure": {
     "id": "3835360980",
     "previewUrl": "https://images.steamusercontent.com/ugc/14542206556756953538/C5CA730184354118F771C8A32B3D28A9C4982A2B/",
@@ -276,8 +281,8 @@
   },
   "kz_bluuu": {
     "id": "3856286243",
-    "previewUrl": "https://images.steamusercontent.com/ugc/10452501222269336661/E1BAF3605D9E8B06F81E9E9BE62E58EAC44AF92F/",
-    "timeUpdated": 1797640002
+    "previewUrl": "https://images.steamusercontent.com/ugc/9994101677846667550/274D85D5D579AA23893F0C72485A53796215D679/",
+    "timeUpdated": 1797688256
   },
   "kz_boonies": {
     "id": "3591354316",
@@ -740,9 +745,9 @@
     "timeUpdated": 1791195553
   },
   "kz_futureblock": {
-    "id": "3515673845",
-    "previewUrl": "https://images.steamusercontent.com/ugc/11389503825640603680/338DD4DF278CC8BD5EA7BBD9033B24FFA9C8703F/",
-    "timeUpdated": 1751569997
+    "id": "3499868617",
+    "previewUrl": "https://images.steamusercontent.com/ugc/9525003217027901869/8473EF71A75FC612AE0C8FE44254419E613ACE51/",
+    "timeUpdated": 1792423781
   },
   "kz_fuyu": {
     "id": "3694971410",
@@ -1256,8 +1261,8 @@
   },
   "kz_leto": {
     "id": "3678231750",
-    "previewUrl": "https://images.steamusercontent.com/ugc/11885551371005918584/1D296735D5F9A4D1D429F440DD0689B80A3FCD8E/",
-    "timeUpdated": 1778523395
+    "previewUrl": "https://images.steamusercontent.com/ugc/16129213150145244748/FEBB49E87CF38866FBD45C7264DB439B6ED9D47B/",
+    "timeUpdated": 1797743778
   },
   "kz_leto_v2": {
     "id": "3070830826",
@@ -1351,13 +1356,13 @@
   },
   "kz_maldives": {
     "id": "3759771524",
-    "previewUrl": "https://images.steamusercontent.com/ugc/11671445001430345795/F6552F044DB1D74414D07302E47A2694263A5545/",
-    "timeUpdated": 1796121861
+    "previewUrl": "https://images.steamusercontent.com/ugc/14464235649926151859/6ACE6BD857C2B0B757A08A0F8ADE261C7F2B2725/",
+    "timeUpdated": 1797598606
   },
   "kz_mandelbrot": {
     "id": "3855361298",
-    "previewUrl": "https://images.steamusercontent.com/ugc/9846809349371019269/E3318B17E44E50108735637439A441EDA186FE78/",
-    "timeUpdated": 1797430222
+    "previewUrl": "https://images.steamusercontent.com/ugc/17770204838584887010/49884F06C688DDFD707555B96D18639F8087C308/",
+    "timeUpdated": 1797682029
   },
   "kz_maya": {
     "id": "3491997295",
@@ -1516,8 +1521,8 @@
   },
   "kz_notmute": {
     "id": "3159507211",
-    "previewUrl": "https://images.steamusercontent.com/ugc/13122101632645137906/DC543AC3B3574A49214E50EB8A70CC03E3F4FD7B/",
-    "timeUpdated": 1797425990
+    "previewUrl": "https://images.steamusercontent.com/ugc/13000033414555783756/BBA32BD4258193634FEED7890D191BD94B218841/",
+    "timeUpdated": 1797693951
   },
   "kz_oasis": {
     "id": "3733142798",
@@ -1540,9 +1545,9 @@
     "timeUpdated": 1793813013
   },
   "kz_oloramasa": {
-    "id": "3421622610",
-    "previewUrl": "https://images.steamusercontent.com/ugc/10818632663580015910/C6F7087A2D220694975C42618D7A370354037212/",
-    "timeUpdated": 1768849791
+    "id": "3848508802",
+    "previewUrl": "https://images.steamusercontent.com/ugc/16183269356324142959/E62E3FB82E6954D985B7EF5355FD74F2ACB5BECD/",
+    "timeUpdated": 1797294657
   },
   "kz_onlime": {
     "id": "3333177952",
@@ -1804,6 +1809,11 @@
     "previewUrl": "https://images.steamusercontent.com/ugc/15129740893242769408/0C8F5DAF8AB71757AA0A3CA1D2338B69C761567D/",
     "timeUpdated": 1779447696
   },
+  "kz_sandbox": {
+    "id": "3857964540",
+    "previewUrl": "https://images.steamusercontent.com/ugc/13972353406381258941/0B575365566C2C0632B8594CBD2B97B6AA66520A/",
+    "timeUpdated": 1797716203
+  },
   "kz_sandstone_mq": {
     "id": "3498064307",
     "previewUrl": "https://images.steamusercontent.com/ugc/13363620521757984264/5D4A4214808CD8F2D8578E7B6BA448B0C5B096C7/",
@@ -1962,7 +1972,7 @@
   "kz_slide_god": {
     "id": "3823806345",
     "previewUrl": "https://images.steamusercontent.com/ugc/15606212249921936070/AD0C6224A3362A013EB935B1149C811B7A88F0E4/",
-    "timeUpdated": 1797350526
+    "timeUpdated": 1797706095
   },
   "kz_slide_isnt_kz": {
     "id": "3428185106",
