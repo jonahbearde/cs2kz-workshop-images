@@ -395,9 +395,9 @@
     "timeUpdated": 1771938276
   },
   "kz_checkmate": {
-    "id": "3778553254",
-    "previewUrl": "https://images.steamusercontent.com/ugc/10366345292620369125/12011C25ECB88B4FDD747CDE3D997A6B47A615FB/",
-    "timeUpdated": 1786013298
+    "id": "3070194623",
+    "previewUrl": "https://images.steamusercontent.com/ugc/16245905561475639654/90B0DB328E341E45BB71131C9980A69E4B65F33C/",
+    "timeUpdated": 1758543625
   },
   "kz_cheese": {
     "id": "3515664229",
@@ -708,6 +708,11 @@
     "id": "3800050651",
     "previewUrl": "https://images.steamusercontent.com/ugc/10526810225048024535/4728FD1C0BF044A5064F46932CB12F2418211BC4/",
     "timeUpdated": 1795975914
+  },
+  "kz_espoir": {
+    "id": "3867935404",
+    "previewUrl": "https://images.steamusercontent.com/ugc/18220888462966285367/D14E95A6613BFC00D7F8C52260A4B8F915DA09C9/",
+    "timeUpdated": 1798841914
   },
   "kz_evelor": {
     "id": "3785879853",
@@ -1284,6 +1289,11 @@
     "previewUrl": "https://images.steamusercontent.com/ugc/12814515918183230781/1B86873A4DD7F537616ED536D33852790F0AD094/",
     "timeUpdated": 1765380800
   },
+  "kz_lastwork_p2": {
+    "id": "3867999558",
+    "previewUrl": "https://images.steamusercontent.com/ugc/18385680900623165126/908C20309F1136FAED032C8FD4FCED5A5D4992A7/",
+    "timeUpdated": 1798826939
+  },
   "kz_lean": {
     "id": "3687183209",
     "previewUrl": "https://images.steamusercontent.com/ugc/10345365175919240933/521763E7220F11E5B5F03E236ECB0E785C2ABAA4/",
@@ -1308,6 +1318,11 @@
     "id": "3374560468",
     "previewUrl": "https://images.steamusercontent.com/ugc/14058982473719553514/5282207D6811B7B42960F3B477B04FC5B8A3BE62/",
     "timeUpdated": 1761284193
+  },
+  "kz_liberty": {
+    "id": "3867848728",
+    "previewUrl": "https://images.steamusercontent.com/ugc/11672539253551070072/2447B78531B39238880299DB77CB7D6E9851C6EB/",
+    "timeUpdated": 1798872471
   },
   "kz_liminal_geode": {
     "id": "3747717986",
@@ -1537,7 +1552,7 @@
   "kz_nikita_ohio": {
     "id": "3783364871",
     "previewUrl": "https://images.steamusercontent.com/ugc/11014322678914764498/7363D581E3DEE2E5729A782553D2E14D81153369/",
-    "timeUpdated": 1786730770
+    "timeUpdated": 1798843040
   },
   "kz_nix": {
     "id": "3587750305",
@@ -1821,8 +1836,8 @@
   },
   "kz_runeward": {
     "id": "3854319568",
-    "previewUrl": "https://images.steamusercontent.com/ugc/16501849158114563533/C3691D772E9108BA6310AA55A8CDA822646A8FEE/",
-    "timeUpdated": 1798646731
+    "previewUrl": "https://images.steamusercontent.com/ugc/13397180805536228410/136799F9BB47EF6D20A190DF491F4F8561C1CF91/",
+    "timeUpdated": 1798873474
   },
   "kz_sahara": {
     "id": "3718317934",
@@ -2388,6 +2403,11 @@
     "id": "3558413325",
     "previewUrl": "https://images.steamusercontent.com/ugc/11652806326928268905/3C0500C768EF03DE55BC6C1EE7669215C3F8576F/",
     "timeUpdated": 1775358984
+  },
+  "kz_verdant": {
+    "id": "3852635447",
+    "previewUrl": "https://images.steamusercontent.com/ugc/14589375947315765278/F5334F84BA47A799FB6F1F295A3F7520076F2DB8/",
+    "timeUpdated": 1798834899
   },
   "kz_victoria": {
     "id": "3778549759",
